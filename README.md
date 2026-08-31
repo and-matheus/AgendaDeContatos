@@ -1,4 +1,4 @@
-# Agenda de Contatos
+# Contact List
 
 A simple contact list application that allows users to manage their saved contacts.
 
